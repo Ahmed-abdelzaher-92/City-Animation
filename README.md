@@ -63,4 +63,10 @@ The sky and the grass are plain rectangle fills; everything else — sun, cloud,
 
 ## Team
 
-Add your names and seat numbers here before submitting.
+| Name | Seat number |
+|---|---:|
+| احمد عبدالظاهر حسن احمد حسن | 2024021 |
+| احمد عبدالرحيم حسن رضوان | 2024020 |
+| محمد صلاح عبدالعليم حسن | 2024233 |
+| يوسف خالد فرحات محمد ادريس | 2024348 |
+| عمر حاتم علي علي شاهين | 2024177 |
