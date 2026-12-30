@@ -1,5 +1,7 @@
 # City-Animation
 
+**Status:** Completed — delivered as a computer-graphics course project in December 2026.
+
 A short animated scene written in Python with NumPy and Matplotlib. Every shape on screen is drawn pixel by pixel by the routines in `algorithms.py`; Matplotlib is only used to display the resulting pixel buffer, so no built-in plotting primitive ever touches the canvas.
 
 The scene: a sun with eight rotating rays, a drifting cloud, a curved road with a dashed centre line, a car driving along that road with spinning wheels, and a few flowers on the grass.
