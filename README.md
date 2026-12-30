@@ -26,6 +26,10 @@ Each routine is implemented once and reused for the shapes it fits, which keeps 
 - Wheel rotation follows `s = rθ`: the angle is the distance travelled divided by the wheel radius.
 - The sun rays rotate, the cloud drifts sideways, and the centre dashes crawl backwards to suggest forward speed.
 
+## Demo
+
+![The animation](city-animation.gif)
+
 ## Preview
 
 | | |
@@ -95,3 +99,6 @@ The sky and the grass are plain rectangle fills; everything else — sun, cloud,
 - Antialias the circle and ellipse edges, which still show the stair steps of the pixel grid
 - Add a small test that draws one frame and compares it against expected pixels
 - Export the frame sequence to a video file from the same code path that draws the preview
+---
+
+Commit messages in this repository follow the [commit conventions](https://github.com/Ahmed-abdelzaher-92/Ahmed-abdelzaher-92/blob/main/COMMIT_CONVENTIONS.md).
