@@ -72,6 +72,24 @@ The sky and the grass are plain rectangle fills; everything else — sun, cloud,
 | محمد صلاح عبدالعليم حسن | 2024233 |
 | يوسف خالد فرحات محمد ادريس | 2024348 |
 
+## Case study
+
+**Problem.** A computer-graphics course asked for a scene drawn with the raster algorithms themselves, not with a library that draws for you. The scene had to move, and the motion had to follow from the drawing rather than from a video tool.
+
+**Technical constraints.** Python with NumPy and Matplotlib, with Matplotlib allowed only as the display and never as a drawing primitive. The output had to be explainable line by line in a discussion, so the code had to stay short enough to read. A preview video was required for submission.
+
+**Important decisions.**
+- *A pixel buffer instead of plotting calls.* `raster.py` holds the frame as a NumPy array and the algorithms write into it. Rejected: Matplotlib patches, which would have drawn the scene but demonstrated nothing.
+- *One implementation per algorithm, reused wherever it fits.* Rejected: a separate routine for each shape, which would have duplicated code without showing anything new.
+- *Motion driven by arc length.* The road is a Hermite curve sampled into 240 points and the car follows the curve's cumulative arc length, so its speed stays constant through the bend. Rejected: a constant parameter step, which visibly speeds up and slows down.
+
+**Implementation.** Three source files: `algorithms.py` (DDA and Bresenham lines, midpoint circle and ellipse, Hermite curves, scanline fill), `raster.py` (the pixel frame and shape filling) and `simple_animation.py` (scene and motion). The scene is drawn at 320 × 180 and scaled 3× to 960 × 540.
+
+**Actual results.** A 6-second clip at 24 fps: 144 frames at 960 × 540, committed as `simple_animation.mp4` with four preview frames. The car holds a constant speed through the bend and the wheels rotate by distance travelled divided by radius.
+
+**Lessons learned.** Drawing at 320 × 180 and scaling 3× keeps the algorithm output visible as pixels, which is the point of the exercise; drawing directly at 960 × 540 would have hidden it. The edges of circles and ellipses still show the stair steps of the grid, the honest limit of not antialiasing.
+
+
 ## What I would improve next
 
 - Antialias the circle and ellipse edges, which still show the stair steps of the pixel grid
