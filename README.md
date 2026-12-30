@@ -37,7 +37,9 @@ Each routine is implemented once and reused for the shapes it fits, which keeps 
 | ![Frame 1](preview_01.png) | ![Frame 2](preview_02.png) |
 | ![Frame 3](preview_03.png) | ![Frame 4](preview_04.png) |
 
-Full video: [`simple_animation.mp4`](simple_animation.mp4) — 6 seconds, 960×540, 24 fps.
+The full clip, 6 seconds at 960×540 and 24 fps:
+
+https://github.com/user-attachments/assets/b1b95486-e463-452d-83e4-76d33141f47b
 
 ## Running
 
