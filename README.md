@@ -69,3 +69,9 @@ The sky and the grass are plain rectangle fills; everything else — sun, cloud,
 | احمد عبدالرحيم حسن رضوان | 2024020 |
 | محمد صلاح عبدالعليم حسن | 2024233 |
 | يوسف خالد فرحات محمد ادريس | 2024348 |
+
+## What I would improve next
+
+- Antialias the circle and ellipse edges, which still show the stair steps of the pixel grid
+- Add a small test that draws one frame and compares it against expected pixels
+- Export the frame sequence to a video file from the same code path that draws the preview
